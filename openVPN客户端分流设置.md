@@ -31,4 +31,7 @@
 
  
  
- 其他xxx.ovpn配置不变  主要是添加 route-nopull /  route-metric  /  route ip mask vpn_gateway三个参数即可让目标IP分流到ovpn服务器
+ 其他xxx.ovpn配置不变  
+主要是添加 
+route-nopull /  route-metric  /  route ip mask vpn_gateway
+三个参数即可让目标IP分流到ovpn服务器
