@@ -25,7 +25,7 @@
 
  #route-nopull 禁止openvpn服务器路由推送-(openvpn服务器默认全部转发)#
 
- #设置route-metric 设置路由跳数  设置大一些，不然route-nopull设置无效#
+ #设置route-metric 设置路由跳数  设置大一些(比如 150)，不然route-nopull设置无效#
 
  #设置 访问66.66.66.66的目标ip 走openvpn通道，其他走本地网络#
 
